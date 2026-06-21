@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build outputs
+build/
+dist/
+*.spec
+*.exe
+
+# Runtime and debug output
+debug/
+report/
+*.log
+*.out.log
+*.err.log
+
+# Local data and credentials
+*.xlsx
+*.xls
+*.xlsm
+.env
+.env.*
+!.env.example
+
+# Browser profiles, images, and generated content
+chrome_profile/
+tistory_chrome_profile/
+thumb/
+body/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.html
+
+# Temporary and backup files
+_tmp*
+tmp/
+temp/
+backup/
+백업/
+*.bak*
+*.tmp
+*.ndjson
+~$*
+tstory_excel_pending_*
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,8 @@
+beautifulsoup4
+lxml
+openpyxl
+Pillow
+playwright
+pyperclip
+webdriver-manager
+selenium
